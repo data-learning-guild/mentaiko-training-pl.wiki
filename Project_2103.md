@@ -46,8 +46,8 @@ diagram link [here](https://drive.google.com/file/d/1QPkndF17gyR8Vs3TdEExw3AuueY
             - Transformを改修し、より使いやすく、漏れのないDWHにしたい。（データモデリングの改修、DataLakeの追加など）
             - Embulk, Digdagを導入し、高速バルクインポート＋ワークフローの管理を実現したい
 
+![da77ba120cc806172e7683539713c7d1](https://user-images.githubusercontent.com/47057787/128658123-3d66015a-fdb3-462c-b545-f620e70ef88d.png)
 
-![system_overview-now.png](/attachment/603a1e48f8d0d40048bd0ed9)
 
 #### Phase 1 : THIS PROJECT'S GOAL (本プロジェクトのゴール)
 
@@ -55,13 +55,13 @@ diagram link [here](https://drive.google.com/file/d/1QPkndF17gyR8Vs3TdEExw3AuueY
 - Trainingマシンのサーバー化
 - ReccomenderAPIサーバーとInferenceサーバーの分離（大変そうなのでスコープから外すかも）
 
-![system_overview-phase1.png](/attachment/603a1e52f8d0d40048bd0edc)
+![7e67b6690c3de45403f4d9be5e081c80 (1)](https://user-images.githubusercontent.com/47057787/128658130-6c5cd097-07db-4002-9996-f7a333e4ca09.png)
 
 #### Phase 2 : NEXT PROJECT (もっと先のゴール)
 
 - ETL改善
 
-![system_overview-phase2.png](/attachment/603a1e59f8d0d40048bd0edd)
+![e5f67f0835f7fc211920bb635ee35667](https://user-images.githubusercontent.com/47057787/128658148-0da7f961-7340-41cc-8e98-f2a956c523a8.png)
 
 ### DELIVERABLES (成果物)
 
