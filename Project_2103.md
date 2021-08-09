@@ -1,10 +1,3 @@
-Contents
-=========
-
-| Page Tree |
-| --------- |
-| $lsx(/Projects/Planning-2103) |
-
 
 # SIMPLIFIED PROJECT PLAN
 
