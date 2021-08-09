@@ -86,14 +86,14 @@
 - Out 評価結果保存場所：（保留、そもそもレコメンドの評価の仕組みがない）
 
 ## 構成案図
-![train_server (1).png](/attachment/6077ea5f8d651f00497c9d04)
+
+![b059df71625f3292c2acb7996644502d](https://user-images.githubusercontent.com/47057787/128658269-141ea8ca-11ea-4921-951d-c04062cf4dcc.png)
 
 ### 詳細 - Training Component
 
 大きく４つのプログラムを作ることになりそう。（簡単のためリポジトリは分けない想定）
 
-![user_search_repo_arch.png](/attachment/6088bed2a0fffa00498ca001)
-
+![fd8f3253e1eaf12947914c0164e51e60](https://user-images.githubusercontent.com/47057787/128658304-5e6b25ef-e20b-4b89-b048-934e8f5c5c29.png)
 
 # 参考資料
 ■参考資料
